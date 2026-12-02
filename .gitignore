@@ -2,6 +2,7 @@
 cache/
 .convert-workdir/
 node_modules/
+local/
 
 # whisper.cpp build (submodule)
 whisper.cpp/build/
